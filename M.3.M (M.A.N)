@@ -1,0 +1,93 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package mezcla3matrices;
+
+/**
+ *
+ * @author Alvaro
+ */
+public class Mezcla3Matrices {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // Llamada a los métodos para imprimir las 3 matrices
+        imprimirMiMatrizAlvaro();
+        imprimirMatrizNicole();
+        imprimirMatrizMafe();
+    }
+
+// ----------------------------------------------------------------------------------
+// MÉTODO 1: Tu matriz de Procesadores (String 5x5)
+// ----------------------------------------------------------------------------------
+    public static void imprimirMiMatrizAlvaro() {
+        String[][] procesadores = {
+            {"Core Ultra 9 285K", "Ryzen 9 9950X", "Core i9-14900KS", "Core i9-14900KF", "Core i9-14900K"},
+            {"Ryzen 9 7950X", "Core i9-13900K", "Core i9-13900KF", "Ryzen 9 7950X3D", "Core i9-14900F"},
+            {"Core i9-14900", "Core i7-14700KF", "Core i7-14700K", "Core Ultra 7 265KF", "Core Ultra 7 265K"},
+            {"Core i7-14700F", "Core i7-14700", "Core i9-13900F", "Core i9-13900", "Ryzen 9 9900X"},
+            {"Core i7-13700KF", "Core i7-13700K", "Core i7-13700F", "Core i7-13700", "Core i9-12900KS"}
+        };
+
+        System.out.println("\n=======================================================");
+        System.out.println("1. Matriz de Alvaro (Procesadores)");
+        System.out.println("=======================================================");
+        
+        for (int i = 0; i < procesadores.length; i++) {
+            for (int j = 0; j < procesadores[i].length; j++) {
+                // Usamos printf para formato tabular
+                System.out.printf("%-20s", procesadores[i][j]); 
+            }
+            System.out.println();
+        }
+    }
+
+// ----------------------------------------------------------------------------------
+// MÉTODO 2: Matriz de Nicole (String 5x5)
+// ----------------------------------------------------------------------------------
+    public static void imprimirMatrizNicole() {
+        String array [][] = {{"Yenes", "Wones","Pesos", "Dolares", "Euros"},
+                             {"Libra", "Vatu", "Dinar", "Real", "Yuan"},
+                             {"Quetzal", "Rupia", "Rublo", "Dirham","Lira"},
+                             {"Dinar", "Baht", "Sol", "Rand", "Chelin"},
+                             {"Franco", "Loti", "Pula", "Bir", "Kina"}};
+        
+        System.out.println("\n=======================================================");
+        System.out.println("2. Matriz de Nicole (Monedas del mundo)");
+        System.out.println("=======================================================");
+
+        for (int i = 0; i < array.length; i++) {
+            for (int j = 0; j < array[i].length; j++) {
+                // Usamos printf para formato tabular
+                System.out.printf("%-20s", array[i][j]); 
+            }
+            System.out.println();
+        }
+    }
+
+// ----------------------------------------------------------------------------------
+// MÉTODO 3: Matriz de Mafe (double 5x6)
+// ----------------------------------------------------------------------------------
+    public static void imprimirMatrizMafe() {
+        double puntos [][] = {{3.4, 3.7, 3.9, 4.0, 4.1, 4.2},
+                             {4.2, 4.2, 4.5, 4.5, 4.5, 4.5},
+                             {4.6, 5, 5.1, 5.2, 5.3, 5.5},
+                             {5.7, 5.8, 5.8, 5.9, 6.0, 6.2},
+                             {6.2, 6.2, 6.3, 6.4, 6.5, 6.8}};
+        
+        System.out.println("\n=======================================================");
+        System.out.println("3. Matriz de Mafe (Puntos de basketball)");
+        System.out.println("=======================================================");
+        
+        for (int i = 0; i < puntos.length; i++) { // filas
+            for (int j = 0; j < puntos[0].length; j++) { // columnas
+                // Usamos printf con formato para números decimales
+                System.out.printf("%-10.1f", puntos[i][j]); 
+            }
+            System.out.println();
+        }
+    }
+}
